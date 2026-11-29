@@ -1,18 +1,18 @@
 #include <iostream>
-#include "Vehicle.h"
+#include "Shape.h"
 #include <vector>
 using namespace std;
 
 int main() {
-    vector<Vehicle *> vehicles;
-    vehicles.push_back(new Car(130));
-    vehicles.push_back(new Bicycle(25));
+    vector<Shape *> shapes;
+    shapes.push_back(new Circle("Red", 5));
+    shapes.push_back(new Rectangle("Blue", 4, 6));
+    shapes.push_back(shapes[0]->clone());
+    for (Shape *s: shapes) {
+        cout << s->getColor() << ": area - " << s->area() << endl;
+        delete s;
+    }
 
-    for (Vehicle *v: vehicles) {
-        v->go();
-    }
-    for (Vehicle *v: vehicles) {
-        delete v;
-    }
+
     return 0;
 }
