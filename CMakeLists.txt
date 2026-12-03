@@ -25,4 +25,7 @@ add_executable(prjc_2026 cv1-files/main_files.c
         cv9-Polymorfismus/main.cpp
         cv9-Polymorfismus/Box.cpp
         cv9-Polymorfismus/Box.h
+        cv10-Polymorfismus2/Ucty.cpp
+        cv10-Polymorfismus2/Ucty.h
+        cv10-Polymorfismus2/Test.cpp
 )
