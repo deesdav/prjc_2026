@@ -28,4 +28,13 @@ add_executable(prjc_2026 cv1-files/main_files.c
         cv10-Polymorfismus2/Ucty.cpp
         cv10-Polymorfismus2/Ucty.h
         cv10-Polymorfismus2/Test.cpp
+        cv12-Kompozice/Produkt.cpp
+        cv12-Kompozice/Produkt.h
+        cv12-Kompozice/Doprava.cpp
+        cv12-Kompozice/Doprava.h
+        cv12-Kompozice/Platba.cpp
+        cv12-Kompozice/Platba.h
+        cv12-Kompozice/Sleva.cpp
+        cv12-Kompozice/Sleva.h
+        cv12-Kompozice/main.cpp
 )
