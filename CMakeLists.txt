@@ -44,6 +44,4 @@ add_executable(prjc_2026 cv1-files/main_files.c
         cv12-C++/Forum.h
         cv12-C++/Prispevek.cpp
         cv12-C++/Prispevek.h
-        cv12-C++/Tema.cpp
-        cv12-C++/Tema.h
 )

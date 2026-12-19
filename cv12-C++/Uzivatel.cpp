@@ -2,12 +2,18 @@
 
 #include <iostream>
 
-void Uzivatel::prijem_prispevek(const Prispevek &p) const {
-    for (const auto &f: fora) {
-        std::cout << nick << " prijal: " << f.first << " od: " << f.second << "\n";
-    }
+#include "Forum.h"
+
+
+Uzivatel::Uzivatel(std::string _nick, int _vek) : nick(_nick), vek(_vek) {
 }
 
-void Uzivatel::posli_prispevek(const Forum &f, const Prispevek &p) const {
-    fora[f.get_nazev()].prijem_prispevek(p);
+void Uzivatel::prijem_prispevek(const Prispevek &p) const {
+    std::cout << "Zpravu prijal: " << nick << "Prispevek: od" <<
+            p.get_autor() << ", zprava: " << p.get_zprava() << " v " << p.get_timestamp() <<
+            std::endl;
+}
+
+void Uzivatel::posli_prispevek(Forum &f, const Prispevek &p) const {
+    f.prijem_prispevek(p);
 }
